@@ -10,3 +10,5 @@ A simple editor for writing and previewing Markdown.
 
 ## Purpose
 To make Markdown writing easier.
+## Usage
+Write Markdown content and preview how the formatted output looks.
