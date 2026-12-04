@@ -12,3 +12,5 @@ A simple editor for writing and previewing Markdown.
 To make Markdown writing easier.
 ## Usage
 Write Markdown content and preview how the formatted output looks.
+## Example
+Write a Markdown heading and preview its formatted appearance.
