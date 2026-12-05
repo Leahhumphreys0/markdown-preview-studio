@@ -14,3 +14,5 @@ To make Markdown writing easier.
 Write Markdown content and preview how the formatted output looks.
 ## Example
 Write a Markdown heading and preview its formatted appearance.
+## Project Goals
+Improve the Markdown writing and preview experience.
