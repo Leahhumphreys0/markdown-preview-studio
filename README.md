@@ -16,3 +16,6 @@ Write Markdown content and preview how the formatted output looks.
 Write a Markdown heading and preview its formatted appearance.
 ## Project Goals
 Improve the Markdown writing and preview experience.
+## Key Benefits
+- Convenient Markdown editing
+- Clear content previews
