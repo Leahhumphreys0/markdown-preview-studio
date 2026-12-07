@@ -19,3 +19,5 @@ Improve the Markdown writing and preview experience.
 ## Key Benefits
 - Convenient Markdown editing
 - Clear content previews
+## Future Improvements
+- Add customizable preview themes.
