@@ -21,3 +21,5 @@ Improve the Markdown writing and preview experience.
 - Clear content previews
 ## Future Improvements
 - Add customizable preview themes.
+## Usage Tips
+Preview Markdown content before publishing.
