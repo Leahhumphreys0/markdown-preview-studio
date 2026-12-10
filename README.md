@@ -23,3 +23,5 @@ Improve the Markdown writing and preview experience.
 - Add customizable preview themes.
 ## Usage Tips
 Preview Markdown content before publishing.
+## Testing Checklist
+- [ ] Check the preview of Markdown headings and lists.
